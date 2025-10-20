@@ -1,0 +1,29 @@
+.water-supply-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .chart-box {
+    margin: 20px 0;
+  }
+  
+  .summary {
+    background-color: #fff;
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 5px solid #007bff;
+    border-radius: 8px;
+  }
+  
+  .status-ok {
+    color: #28a745;
+    font-weight: bold;
+  }
+  
+  .status-alert {
+    color: #dc3545;
+    font-weight: bold;
+  }
+  

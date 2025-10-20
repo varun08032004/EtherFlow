@@ -1,0 +1,60 @@
+/* 🔹 Grid Layout for Dashboard */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 🔹 Water Usage Heatmap */
+.water-usage-container {
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: -50px;
+  margin-left: -200px;
+}
+
+.map-container {
+  height: 300px;
+  width: 100%;
+}
+
+/* 🔹 Leak Detection */
+.leak-detection-container {
+  background-color: #ffe6e6;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: -370px;
+}
+
+.leak-detection-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.leak-detection-container li {
+  font-size: 16px;
+  font-weight: bold;
+  padding: 5px 0;
+}
+
+/* 🔹 Water Supply Status */
+.water-supply-container {
+  background-color: #e6ffe6;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: -50px;
+  width: 300px;
+}
+
+/* 🔹 Rainwater Harvesting */
+.rainwater-container {
+  background-color: #ffffcc;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}

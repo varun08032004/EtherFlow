@@ -1,0 +1,120 @@
+/* Centers the login container properly */
+.login-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #f0f2f5, #e3e6eb);
+}
+
+/* Input fields */
+.login-container input {
+  margin: 10px 0;
+  padding: 12px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border-color 0.3s;
+}
+
+.login-container input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.login-container input.invalid {
+  border-color: red;
+}
+
+/* Login Button */
+.login-container .login-btn {
+  padding: 8px 16px;
+  width: 80%;
+  border: none;
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 14px;
+}
+
+.login-container .login-btn:hover {
+  background-color: #0056b3;
+}
+
+.login-container .login-btn:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Error message */
+.error-message {
+  color: red;
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+/* Password visibility */
+.password-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.password-container input {
+  width: 100%;
+  padding-right: 40px; /* Space for icon */
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Forgot Password Link */
+.forgot-password {
+  color: purple;
+  text-decoration: underline;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 10px 0;
+  display: inline-block;
+}
+
+.forgot-password:hover {
+  color: darkviolet;
+}
+
+/* Signup Link */
+.signup-link {
+  color: purple;
+  text-decoration: underline;
+}
+
+.signup-link:hover {
+  color: darkviolet;
+}
+
+/* Success Message */
+.success-message {
+  color: green;
+  font-size: 14px;
+  margin-top: 5px;
+}

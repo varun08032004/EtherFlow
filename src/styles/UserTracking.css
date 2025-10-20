@@ -1,0 +1,89 @@
+.tracking-wrapper {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 350px;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #007bff;
+}
+
+.user-info,
+.live-usage-card,
+.alerts-section,
+.chart-section {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.live-usage-card p {
+  font-size: 2rem;
+  color: #28a745;
+  text-align: center;
+}
+
+.summary-cards {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0;
+}
+
+.card {
+  flex: 1;
+  margin: 0 0.5rem;
+  background: #e9ecef;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.toggle-buttons {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.toggle-buttons button {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #dee2e6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.toggle-buttons button.active,
+.toggle-buttons button:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.export-btn {
+  display: block;
+  margin: 2rem auto;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.export-btn:hover {
+  background-color: #0056b3;
+}
+
+.loading {
+  font-size: 1.2rem;
+  text-align: center;
+  margin-top: 2rem;
+}
